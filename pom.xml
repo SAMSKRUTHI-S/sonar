@@ -17,7 +17,6 @@
          <sonar.projectKey>simple-calculator1</sonar.projectKey>
          <sonar.projectName>Simple Calculator</sonar.projectName>
          <sonar.host.url>http://localhost:9000</sonar.host.url>
-          <sonar.token>${env.SONAR_TOKEN}</sonar.token>
     </properties>
 
     <dependencies>
