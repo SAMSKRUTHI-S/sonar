@@ -1,5 +1,3 @@
-kxj
-kksd
 public class Calculator {    
     public int add(int a, int b) {
         return a + b;
@@ -23,7 +21,10 @@ public class Calculator {
 
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
-
+        int x=10;int q=0;
+        if(q==x){
+            x=0;
+        }
         System.out.println("Simple Calculator");
         System.out.println("Addition: " + calculator.add(10, 5));
         System.out.println("Subtraction: " + calculator.subtract(10, 5));
